@@ -1,5 +1,6 @@
 # Phishing-soc-homelab-project
 Executing a phishing email
 
-<img width="2600" height="1500" alt="Screenshot 2026-12-08 205648" src="https://github.com/user-attachments/assets/f88f98c3-62da-47c6-ad91-4c8c7d0ba26a" />
+<img width="100" height="232" alt="post-containment service validation" src="https://github.com/user-attachments/assets/a33cb1d9-5842-419d-affe-ef8cd1a94a1b" />
+
 
